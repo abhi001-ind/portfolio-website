@@ -25,7 +25,7 @@ import {
 import { ImageWithFallback } from "./components/figma/ImageWithFallback";
 import { projectId, publicAnonKey } from "../../utils/supabase/info";
 import { toast, Toaster } from "sonner";
-import userPhoto from "../assets/profile.png";
+const userPhoto = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=800&q=80";
 const projectImage =
   "https://images.unsplash.com/photo-1765009433753-c7462637d21f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwY2xvdGhpbmclMjBzdG9yZSUyMGludGVyaW9yJTIwbWluaW1hbHxlbnwxfHx8fDE3NzA5OTcxMTd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral";
 
