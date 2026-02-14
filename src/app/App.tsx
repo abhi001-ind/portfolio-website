@@ -454,24 +454,24 @@ const Contact = () => {
 
     try {
       const response = await fetch(
-        `https://${projectId}.supabase.co/functions/v1/make-server-eb149e01/contact`,
+        "https://formsubmit.co/ajax/abhishekrudragoudra@gmail.com",
         {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
-            Authorization: `Bearer ${publicAnonKey}`,
+            Accept: "application/json",
           },
           body: JSON.stringify(formData),
         },
       );
 
+      const result = await response.json();
+
       if (response.ok) {
-        toast.success("Message sent successfully!");
+        toast.success("Message sent successfully! I will get back to you soon.");
         setFormData({ name: "", email: "", message: "" });
       } else {
-        toast.error(
-          "Failed to send message. Please try again.",
-        );
+        toast.error("Failed to send message. Please try again.");
       }
     } catch (error) {
       console.error("Error submitting form:", error);
